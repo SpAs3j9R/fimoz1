@@ -1,0 +1,15 @@
+Command: cmake -G Ninja -B /Users/myvapezgone/Documents/esvape/fimoz1/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/myvapezgone/.espressif/python_env/idf6.1_py3.10_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /Users/myvapezgone/Documents/esvape/fimoz1
+NOTE: /Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:383: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild:423: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hw_support/./lowpower/port/esp32p4/Kconfig.p4_rev3_mspi_workaround:6: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_mm/Kconfig:20: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+NOTE: /Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_system/./port/soc/esp32/Kconfig.memory:24: Deprecation notice: hex literal '0' without '0x' prefix detected. In the next major version, hex literals will be required to have a '0x' prefix.
+Default value for MBEDTLS_X509_TRUSTED_CERT_CALLBACK in sdkconfig is n but it is y according to Kconfig.
+Using default value from sdkconfig (n).
+Default value for MBEDTLS_CERTIFICATE_BUNDLE_CROSS_SIGNED_VERIFY in sdkconfig is n but it is y according to Kconfig.
+Using default value from sdkconfig (n).
+NOTE: Kconfig parser version: 1
+NOTE: Kconfig defaults policy: use sdkconfig
+NOTE: Status: Finished with notifications
+NOTE: /Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/mbedtls/Kconfig:456: MBEDTLS_X509_TRUSTED_CERT_CALLBACK: Kconfig default value: y, sdkconfig default value: n, using n from sdkconfig
+NOTE: /Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/mbedtls/Kconfig:546: MBEDTLS_CERTIFICATE_BUNDLE_CROSS_SIGNED_VERIFY: Kconfig default value: y, sdkconfig default value: n, using n from sdkconfig

@@ -1,0 +1,21 @@
+dependencies:
+  espressif/mbedtls_cxx:
+    component_hash: 36ab2a73be8e280a8300bec7a1a6bce26e962d21e1b37902d050e70754056804
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.2.0
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+direct_dependencies:
+- espressif/mbedtls_cxx
+- idf
+manifest_hash: ee2c9bd18aeb1d5a333e57df54acd02b2b035cc7781e9da55b9d025ece3223db
+target: esp32
+version: 3.0.0

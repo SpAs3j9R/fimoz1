@@ -1,0 +1,7 @@
+dependencies:
+  espressif/mbedtls_cxx:
+    version: '*'
+  idf: '>=5.0'
+  test_certs:
+    path: ../../test_certs
+    version: '*'
