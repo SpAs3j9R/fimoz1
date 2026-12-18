@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "fimoz1",
-    "project_version":    "52ca213-dirty",
+    "project_version":    "9b937fb-dirty",
     "project_path":       "/Users/myvapezgone/Documents/esvape/fimoz1",
     "idf_path":           "/Users/myvapezgone/.espressif/v6.1.1/esp-idf",
     "build_dir":          "/Users/myvapezgone/Documents/esvape/fimoz1/build",
@@ -25,8 +25,8 @@
         "COMPONENT_KCONFIGS_PROJBUILD" : "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/app_update/Kconfig.projbuild;/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/bootloader/Kconfig.projbuild;/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_app_format/Kconfig.projbuild;/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_rom/Kconfig.projbuild;/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esptool_py/Kconfig.projbuild;/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/partition_table/Kconfig.projbuild"
     },
     "common_component_reqs": [ "cxx", "esp_libc", "freertos", "esp_hw_support", "heap", "log", "soc", "hal", "esp_rom", "esp_common", "esp_system", "esp_stdio", "xtensa" ],
-    "build_components" : [ "app_update", "bootloader", "bootloader_support", "cxx", "efuse", "esp-tls", "esp_app_format", "esp_blockdev", "esp_bootloader_format", "esp_common", "esp_driver_dma", "esp_driver_gpio", "esp_driver_uart", "esp_driver_usb_serial_jtag", "esp_hal_ana_conv", "esp_hal_clock", "esp_hal_dma", "esp_hal_gpio", "esp_hal_gpspi", "esp_hal_i2s", "esp_hal_mspi", "esp_hal_pmu", "esp_hal_regi2c", "esp_hal_rtc_timer", "esp_hal_security", "esp_hal_systimer", "esp_hal_timg", "esp_hal_touch_sens", "esp_hal_uart", "esp_hal_usb", "esp_hal_wdt", "esp_hw_support", "esp_libc", "esp_mm", "esp_partition", "esp_pm", "esp_psram", "esp_ringbuf", "esp_rom", "esp_security", "esp_stdio", "esp_system", "esp_timer", "esp_usb_cdc_rom_console", "espressif__mbedtls_cxx", "esptool_py", "freertos", "hal", "heap", "http_parser", "log", "lwip", "main", "mbedtls", "partition_table", "pthread", "soc", "spi_flash", "tcp_transport", "vfs", "xtensa", "" ],
-    "build_component_paths" : [ "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/app_update", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/bootloader", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/bootloader_support", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/cxx", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/efuse", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp-tls", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_app_format", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_blockdev", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_bootloader_format", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_common", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_driver_dma", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_driver_gpio", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_driver_uart", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_driver_usb_serial_jtag", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_ana_conv", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_clock", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_dma", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_gpio", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_gpspi", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_i2s", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_mspi", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_pmu", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_regi2c", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_rtc_timer", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_security", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_systimer", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_timg", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_touch_sens", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_uart", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_usb", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_wdt", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hw_support", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_libc", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_mm", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_partition", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_pm", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_psram", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_ringbuf", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_rom", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_security", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_stdio", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_system", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_timer", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_usb_cdc_rom_console", "/Users/myvapezgone/Documents/esvape/fimoz1/managed_components/espressif__mbedtls_cxx", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esptool_py", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/freertos", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/hal", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/heap", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/http_parser", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/log", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/lwip", "/Users/myvapezgone/Documents/esvape/fimoz1/main", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/mbedtls", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/partition_table", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/pthread", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/soc", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/spi_flash", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/tcp_transport", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/vfs", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/xtensa", "" ],
+    "build_components" : [ "app_update", "bootloader", "bootloader_support", "cxx", "efuse", "esp-tls", "esp_app_format", "esp_blockdev", "esp_bootloader_format", "esp_common", "esp_driver_dma", "esp_driver_gpio", "esp_driver_uart", "esp_driver_usb_serial_jtag", "esp_hal_ana_conv", "esp_hal_clock", "esp_hal_dma", "esp_hal_gpio", "esp_hal_gpspi", "esp_hal_i2s", "esp_hal_mspi", "esp_hal_pmu", "esp_hal_regi2c", "esp_hal_rtc_timer", "esp_hal_security", "esp_hal_systimer", "esp_hal_timg", "esp_hal_touch_sens", "esp_hal_uart", "esp_hal_usb", "esp_hal_wdt", "esp_hw_support", "esp_libc", "esp_mm", "esp_partition", "esp_pm", "esp_psram", "esp_ringbuf", "esp_rom", "esp_security", "esp_stdio", "esp_system", "esp_timer", "esp_usb_cdc_rom_console", "espressif__mbedtls_cxx", "esptool_py", "freertos", "hal", "heap", "http_parser", "log", "lwip", "main", "mbedtls", "mt", "partition_table", "pthread", "soc", "spi_flash", "tcp_transport", "vfs", "xtensa", "" ],
+    "build_component_paths" : [ "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/app_update", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/bootloader", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/bootloader_support", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/cxx", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/efuse", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp-tls", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_app_format", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_blockdev", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_bootloader_format", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_common", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_driver_dma", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_driver_gpio", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_driver_uart", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_driver_usb_serial_jtag", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_ana_conv", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_clock", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_dma", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_gpio", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_gpspi", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_i2s", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_mspi", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_pmu", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_regi2c", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_rtc_timer", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_security", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_systimer", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_timg", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_touch_sens", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_uart", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_usb", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hal_wdt", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_hw_support", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_libc", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_mm", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_partition", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_pm", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_psram", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_ringbuf", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_rom", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_security", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_stdio", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_system", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_timer", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esp_usb_cdc_rom_console", "/Users/myvapezgone/Documents/esvape/fimoz1/managed_components/espressif__mbedtls_cxx", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/esptool_py", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/freertos", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/hal", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/heap", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/http_parser", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/log", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/lwip", "/Users/myvapezgone/Documents/esvape/fimoz1/main", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/mbedtls", "/Users/myvapezgone/Documents/esvape/fimoz1/components/mt", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/partition_table", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/pthread", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/soc", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/spi_flash", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/tcp_transport", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/vfs", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/xtensa", "" ],
     "build_component_info" : {
         "app_update": {
             "alias": "idf::app_update",
@@ -815,13 +815,13 @@
             "dir": "/Users/myvapezgone/Documents/esvape/fimoz1/main",
             "type": "LIBRARY",
             "lib": "__idf_main",
-            "reqs": [],
-            "priv_reqs": [ "spi_flash", "espressif__mbedtls_cxx" ],
+            "reqs": [ "mt" ],
+            "priv_reqs": [ "esp_driver_gpio", "espressif__mbedtls_cxx" ],
             "managed_reqs": [],
             "managed_priv_reqs": [ "espressif__mbedtls_cxx" ],
             "file": "/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/main/libmain.a",
             "sources": [ "/Users/myvapezgone/Documents/esvape/fimoz1/main/main.c" ],
-            "include_dirs": []
+            "include_dirs": [ "." ]
         },
         "mbedtls": {
             "alias": "idf::mbedtls",
@@ -837,6 +837,21 @@
             "file": "/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/mbedtls/libmbedtls.a",
             "sources": [ "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/mbedtls/port/esp_mem.c", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/mbedtls/port/psa_crypto_storage/esp_psa_key_file.c", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/mbedtls/esp_crt_bundle/esp_crt_bundle.c", "/Users/myvapezgone/Documents/esvape/fimoz1/build/x509_crt_bundle.S" ],
             "include_dirs": [ "port/include", "mbedtls/include", "mbedtls/library", "mbedtls/tf-psa-crypto/core", "mbedtls/tf-psa-crypto/drivers/builtin/src/", "mbedtls/tf-psa-crypto/extras", "esp_crt_bundle/include", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/mbedtls/port/psa_driver/include", "/Users/myvapezgone/.espressif/v6.1.1/esp-idf/components/mbedtls/port/psa_crypto_storage/include" ]
+        },
+        "mt": {
+            "alias": "idf::mt",
+            "target": "___idf_mt",
+            "prefix": "idf",
+            "dir": "/Users/myvapezgone/Documents/esvape/fimoz1/components/mt",
+            "type": "LIBRARY",
+            "lib": "__idf_mt",
+            "reqs": [ "esp_driver_gpio" ],
+            "priv_reqs": [],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "file": "/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/mt/libmt.a",
+            "sources": [ "/Users/myvapezgone/Documents/esvape/fimoz1/components/mt/mt.c" ],
+            "include_dirs": [ "include" ]
         },
         "partition_table": {
             "alias": "idf::partition_table",
@@ -2850,11 +2865,24 @@
             "dir": "/Users/myvapezgone/Documents/esvape/fimoz1/main",
             "source": "project_components",
             "lib": "__idf_main",
-            "reqs": [],
-            "priv_reqs": [ "spi_flash", "espressif__mbedtls_cxx" ],
+            "reqs": [ "mt" ],
+            "priv_reqs": [ "esp_driver_gpio", "espressif__mbedtls_cxx" ],
             "managed_reqs": [],
             "managed_priv_reqs": [ "espressif__mbedtls_cxx" ],
-            "include_dirs": []
+            "include_dirs": [ "." ]
+        },
+        "mt": {
+            "alias": "idf::mt",
+            "target": "___idf_mt",
+            "prefix": "idf",
+            "dir": "/Users/myvapezgone/Documents/esvape/fimoz1/components/mt",
+            "source": "project_components",
+            "lib": "__idf_mt",
+            "reqs": [ "esp_driver_gpio" ],
+            "priv_reqs": [],
+            "managed_reqs": [],
+            "managed_priv_reqs": [],
+            "include_dirs": [ "include" ]
         },
         "espressif__mbedtls_cxx": {
             "alias": "idf::espressif__mbedtls_cxx",

@@ -64,7 +64,6 @@
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/efuse/libefuse.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_hal_timg/libesp_hal_timg.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_timer/libesp_timer.a
-/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_driver_gpio/libesp_driver_gpio.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_hal_uart/libesp_hal_uart.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_pm/libesp_pm.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_mm/libesp_mm.a
@@ -78,11 +77,9 @@
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_system/libesp_system.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_common/libesp_common.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_rom/libesp_rom.a
-/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/hal/libhal.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/log/liblog.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/heap/libheap.a
-/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/soc/libsoc.a
-/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_hal_gpio/libesp_hal_gpio.a
+/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/hal/libhal.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_hal_pmu/libesp_hal_pmu.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_hal_touch_sens/libesp_hal_touch_sens.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_hw_support/libesp_hw_support.a
@@ -90,6 +87,10 @@
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_libc/libesp_libc.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/pthread/libpthread.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/cxx/libcxx.a
+/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/soc/libsoc.a
+/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_hal_gpio/libesp_hal_gpio.a
+/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_driver_gpio/libesp_driver_gpio.a
+/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/mt/libmt.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/http_parser/libhttp_parser.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_ringbuf/libesp_ringbuf.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/esp_psram/libesp_psram.a
@@ -100,4 +101,5 @@
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/espressif__mbedtls_cxx/libespressif__mbedtls_cxx.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/tcp_transport/libtcp_transport.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/main/libmain.a
+/Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/mt/libmt.a
 /Users/myvapezgone/Documents/esvape/fimoz1/build/esp-idf/espressif__mbedtls_cxx/libespressif__mbedtls_cxx.a
