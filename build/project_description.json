@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "fimoz1",
-    "project_version":    "9b937fb-dirty",
+    "project_version":    "3acb9ac-dirty",
     "project_path":       "/Users/myvapezgone/Documents/esvape/fimoz1",
     "idf_path":           "/Users/myvapezgone/.espressif/v6.1.1/esp-idf",
     "build_dir":          "/Users/myvapezgone/Documents/esvape/fimoz1/build",
