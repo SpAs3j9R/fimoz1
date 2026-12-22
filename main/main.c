@@ -32,6 +32,23 @@ void init(void)
     }
     gpio_set_level(lcdPins[10], 1);  // rst: активный низкий, держим в 1
 }
+void draw_plane(uint8_t x, uint8_t y, uint8_t on)
+{
+    lcd_draw_line(x, y, x + 30, y, on);
+    lcd_draw_line(x + 30, y, x + 30, y - 2, on);
+    lcd_draw_line(x + 30, y - 2, x + 25, y - 5, on);
+    lcd_draw_line(x + 25, y - 5, x - 5, y - 5, on);
+    lcd_draw_line(x - 5, y - 5, x, y, on);
+
+    lcd_draw_line(x - 3, y - 5, x - 5, y - 10, on);
+    lcd_draw_line(x - 5, y - 10, x + 3, y - 5, on);
+
+    lcd_draw_line(x + 17, y - 2, x + 10, y + 8, on);
+    lcd_draw_line(x + 10, y + 8, x + 10, y - 2, on);
+
+    lcd_draw_line(x + 17, y - 5, x + 7, y - 12, on);
+    lcd_draw_line(x + 7, y - 12, x + 9, y - 5, on);
+}
 
 void app_main(void)
 {
@@ -41,29 +58,44 @@ void app_main(void)
     lcd_init();
     lcd_clear();
 
-    FILE *file = fopen("cords.txt", "r");
-    if(!file)
-    {
-        printf("idi nahui");
-    }
-    uint8_t x, y;
-
     lcd_buf_clear();
 
-    while(fscanf(file, "%hhu %hhu", &x, &y) == 2)
+   
+
+    //plane
+    uint8_t sx = 5;
+    uint8_t sy = 30;
+    while(1)
     {
-        lcd_draw_pixel(x, y, 1);
+        lcd_draw_line(75, 20, 75, 64, 1);
+        lcd_draw_line(75, 20, 85, 20, 1);
+        lcd_draw_line(85, 20, 85, 64, 1);
+
+        lcd_draw_line(90, 20, 90, 64, 1);
+        lcd_draw_line(90, 20, 100, 20, 1);
+        lcd_draw_line(100, 20, 100, 64, 1);
+
+        lcd_draw_line(95, 20, 95, 13, 1);
+    
+        for(uint8_t i = 0; i < 40; i++)
+        {
+            draw_plane(sx + i, sy, 1);
+            lcd_update();
+            vTaskDelay(175 / portTICK_PERIOD_MS);
+            if(i != 39)
+            {
+                draw_plane(sx + i, sy, 0);
+                lcd_update();
+            }
+            else
+            {
+                lcd_explode(70, sy, 10);
+                lcd_update();
+                
+            }
+        }
+        lcd_buf_clear();
+        lcd_clear();
+        lcd_update();
     }
-
-    fclose(file);
-
-    // lcd_draw_text(0, 0,  "Привет, мир!", 1);
-    // lcd_draw_text(0, 8,  "ESP32 + KS0108", 1);
-    // lcd_draw_text(0, 16, "АБВГДЕЁЖЗИЙКЛМНО", 1);
-    // lcd_draw_text(0, 24, "абвгдеёжзийклмно", 1);
-    // lcd_draw_text(0, 32, "ПРСТУФХЦЧШЩЪЫЬЭЮЯ", 1);
-    // lcd_draw_text(0, 40, "прстуфхцчшщъыьэюя", 1);
-    // lcd_draw_text(0, 48, "0123456789 !?.,:;-+=", 1);
-    // lcd_draw_text(0, 56, "Строка 1\nСтрока 2", 1);  // \n - перенос; ниже экрана не видно
-    lcd_update();
 }
